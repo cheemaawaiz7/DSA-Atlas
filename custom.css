@@ -1,0 +1,6 @@
+.roster-button{position:relative}
+.roster-tooltip{position:absolute;right:-5px;top:calc(100% + 12px);width:280px;padding:12px 14px;border:1px solid #3a414f;border-radius:7px;background:#202531;color:#d9dee7;text-align:left;font:10px/1.8 var(--mono);letter-spacing:.2px;box-shadow:0 10px 28px #0008;opacity:0;visibility:hidden;transform:translateY(-4px);transition:opacity .16s,transform .16s,visibility .16s;z-index:10}
+.roster-tooltip b{font:9px var(--mono);letter-spacing:.5px;color:var(--lime);display:inline-block;margin-bottom:5px}
+.roster-tooltip .teacher-name{display:block;margin-top:7px;padding-top:5px;border-top:1px solid #3a414f}
+.roster-tooltip:before{content:'';position:absolute;right:11px;bottom:100%;border:6px solid transparent;border-bottom-color:#3a414f}
+.roster-button:hover .roster-tooltip,.roster-button:focus-visible .roster-tooltip{opacity:1;visibility:visible;transform:translateY(0)}
